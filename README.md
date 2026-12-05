@@ -78,7 +78,7 @@ The first matching category wins:
 | 1 | Attacking me | Red |
 | 2 | Hostile | Orange |
 | 3 | Neutral | Yellow |
-| 4 | Friendly | Blue |
+| 4 | Friendly | Cyan (`#00FFFF`) |
 | 5 | NPC – Interactive | Green |
 | 6 | NPC – Background | Grey |
 

@@ -9,7 +9,7 @@ local DEFAULT_PRIORITY_COLORS = {
     attacking = RGB8(255, 0, 0),
     hostile = RGB8(255, 102, 0),
     neutral = RGB8(255, 204, 0),
-    friendly = RGB8(0, 0, 255),
+    friendly = RGB8(0, 255, 255),
     useful = RGB8(0, 255, 0),
     useless = RGB8(153, 153, 153),
 }

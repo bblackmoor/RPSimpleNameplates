@@ -37,7 +37,7 @@ SimpleNameplatesDB = {
 
 A valid version-2 saved database separates behavior from look and feel. The structural refactor kept this shape and version. Validation reconstructs settings from defaults, discards invalid and unknown fields, and retains recognized valid settings regardless of the saved schema marker. The retired global stylingEnabled field is discarded rather than copied to every character; missing/invalid character activation defaults on.
 
-Useful and Useless each have one `priorityColors` entry per profile, used in all world and combat contexts. Player - Friendly uses one `friendly` entry in all world and combat contexts, with blue (`#0000FF`) as the default. The former `sanctuaryFriendly`, `sanctuaryUseful`, and `sanctuaryUseless` fields are unknown settings and are discarded during validation; valid `useful` and `useless` values are retained without conversion.
+Useful and Useless each have one `priorityColors` entry per profile, used in all world and combat contexts. Player - Friendly uses one `friendly` entry in all world and combat contexts, with cyan (`#00FFFF`) as the default. The former `sanctuaryFriendly`, `sanctuaryUseful`, and `sanctuaryUseless` fields are unknown settings and are discarded during validation; valid `useful` and `useless` values are retained without conversion.
 
 `appearance.useSlugRendering` is a per-profile boolean, on by default. It selects Slug rendering for styled plate text, with thin black outlines on all styled text, including inside health bars. Copies and reloads retain it; Reset Text enables it. Missing or invalid values use the default. Schema remains 2.
 

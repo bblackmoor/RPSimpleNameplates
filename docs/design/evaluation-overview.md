@@ -72,7 +72,7 @@ flowchart TD
 | Context | Color after classification |
 | --- | --- |
 | Any danger category | Its danger color, including in sanctuary |
-| Sanctuary, same-faction Friendly PC | Shared Friendly color; blue (`#0000FF`) by default |
+| Sanctuary, same-faction Friendly PC | Shared Friendly color; cyan (`#00FFFF`) by default |
 | NPC - Interactive, any context | Shared Interactive color; green (`#00FF00`) by default |
 | NPC - Background, any context | Shared Background bar color; medium grey (`#999999`) by default |
 | Sanctuary, opposite-faction PC | Existing category color if an accessible plate exists; native overhead label otherwise |

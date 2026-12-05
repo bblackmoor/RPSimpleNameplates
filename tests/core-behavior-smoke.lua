@@ -204,7 +204,7 @@ equal(ns.GetAppearanceSetting("nameSize"), 18, "name size default")
 equal(ns.GetAppearanceSetting("namePlacement"), "INSIDE", "placement default")
 equal(ns.PriorityColorForState("attacking"), 1, "default red component")
 for _, case in ipairs({
-    {"friendly", 0, 0, 255},
+    {"friendly", 0, 255, 255},
     {"useful", 0, 255, 0},
     {"useless", 153, 153, 153},
 }) do

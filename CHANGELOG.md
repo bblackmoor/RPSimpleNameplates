@@ -1,3 +1,7 @@
+## 1.2.316 — 2026-12-04
+
+- Change the default Friendly player color to cyan (`#00FFFF`).
+
 ## 1.2.315 — 2026-11-28
 
 - Verify the unit and its current name before restoring a nameplate's cached text.
