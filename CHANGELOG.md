@@ -1,3 +1,11 @@
+## 1.2.317 — 2026-12-05
+
+- Add support for World of Warcraft Retail 12.1.7.
+- Fix stale names when Blizzard reuses a nameplate.
+- Refresh player nameplate colors after zone or PvP status changes.
+- Change the default Friendly player color to cyan (`#00FFFF`).
+- Update the addon icon.
+
 ## 1.2.316 — 2026-12-04
 
 - Change the default Friendly player color to cyan (`#00FFFF`).
