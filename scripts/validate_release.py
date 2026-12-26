@@ -234,7 +234,7 @@ def verify_archive(path, version, source_toc):
         for name in legal:
             read(name)
         assets = set()
-        for source in (ROOT / ADDON / "Media").rglob("*"):
+        for source in (ROOT / ADDON / "media").rglob("*"):
             if source.is_file():
                 name = source.relative_to(ROOT).as_posix()
                 require(name in files and archive.read(name) == source.read_bytes(),

@@ -1,3 +1,7 @@
+## 1.2.318 — 2026-12-26
+
+- Rename both media folders to lowercase and update the addon icon path and packaging checks. Nameplate behavior is unchanged.
+
 ## 1.2.317 — 2026-12-05
 
 - Add support for World of Warcraft Retail 12.1.7.

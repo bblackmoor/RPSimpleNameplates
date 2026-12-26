@@ -30,7 +30,7 @@ ignore:
   - docs
   - tests
   - scripts
-  - Media
+  - media
   - dist
   - RPSimpleNameplates/Libs/README.md
   - RPSimpleNameplates/Libs/LibCustomGlow-1.0
