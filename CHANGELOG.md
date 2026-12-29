@@ -1,3 +1,8 @@
+## 1.2.319 — 2026-12-29
+
+- Add `media/TRP3-OOC.png`.
+- Add `media/TRP3-name-title.png`.
+
 ## 1.2.318 — 2026-12-26
 
 - Rename both media folders to lowercase and update the addon icon path and packaging checks. Nameplate behavior is unchanged.
