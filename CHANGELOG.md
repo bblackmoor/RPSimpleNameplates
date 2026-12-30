@@ -1,3 +1,14 @@
+## 1.2.320 — 2026-12-30
+
+- Update `media/icon-1200.png`.
+- Update `media/icon-1200.psd`.
+- Remove `media/icon-256.png`.
+- Remove `media/icon-256.psd`.
+- Remove `media/icon-400.png`.
+- Remove `media/icon-400.psd`.
+- Remove `media/icon-64.png`.
+- Remove `media/icon-64.psd`.
+
 ## 1.2.319 — 2026-12-29
 
 - Add `media/TRP3-OOC.png`.
