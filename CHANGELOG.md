@@ -1,3 +1,13 @@
+## 1.2.321 — 2026-12-30
+
+- Update `README.md`.
+- Update `RPSimpleNameplates/media/icon-64.tga`.
+- Remove `RPSimpleNameplates/media/icon.blp`.
+- Remove `RPSimpleNameplates/media/icon.png`.
+- Remove `media/TRP3-OOC.png`.
+- Remove `media/TRP3-name-title.png`.
+- Remove `media/screenshot.png`.
+
 ## 1.2.320 — 2026-12-30
 
 - Update `media/icon-1200.png`.

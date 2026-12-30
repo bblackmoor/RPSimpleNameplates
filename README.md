@@ -1,6 +1,6 @@
 # RP Simple Nameplates
 
-<img width="400" height="400" alt="icon-400" src="https://github.com/user-attachments/assets/60460ced-103b-464b-a258-dcbd92c3f04b" />
+<img width="400" height="400" alt="RP Simple Nameplates" src="media/icon-1200.png" />
 
 **RP Simple Nameplates** makes it easier to see who is attacking you, who might, and who is worth talking to. It gives Blizzard's nameplates clear, consistent colors and readable names, with optional roleplaying names and titles. It is for players who want a useful view of the people and creatures around them, especially during everyday play and roleplay. Choose it over Blizzard's defaults for more control over colors and text, or over **EllesmereUI** or **Plater** when a few straightforward settings cover what you need.
 
