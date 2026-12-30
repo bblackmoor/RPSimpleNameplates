@@ -4,13 +4,9 @@
 
 **RP Simple Nameplates** makes it easier to see who is attacking you, who might, and who is worth talking to. It gives Blizzard's nameplates clear, consistent colors and readable names, with optional roleplaying names and titles. It is for players who want a useful view of the people and creatures around them, especially during everyday play and roleplay. Choose it over Blizzard's defaults for more control over colors and text, or over **EllesmereUI** or **Plater** when a few straightforward settings cover what you need.
 
-## What’s new in 1.2.317
+## What’s new in 1.2.322
 
-- Add support for World of Warcraft Retail 12.1.7.
-- Fix stale names when Blizzard reuses a nameplate.
-- Refresh player nameplate colors after zone or PvP status changes.
-- Change the default Friendly player color to cyan (`#00FFFF`).
-- Update the addon icon.
+- The new addon icon shows four colored health bars crossing a gold ring. Nameplate behavior and settings are unchanged.
 
 ## Features
 

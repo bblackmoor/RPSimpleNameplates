@@ -1,3 +1,8 @@
+## 1.2.322 — 2026-12-30
+
+- Refresh the addon icon in World of Warcraft and the README with four colored health bars crossing a gold ring.
+- Nameplate behavior and settings are unchanged.
+
 ## 1.2.321 — 2026-12-30
 
 - Update `README.md`.
